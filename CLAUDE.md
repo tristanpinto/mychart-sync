@@ -18,3 +18,7 @@ helping a user install, connect, and download records. Runtime package: `health_
 and reports partial failures. It enforces person assignments and installs no schedule.
 The optional [Tidepool guide](docs/tidepool.md) distinguishes file import from the
 legacy API login; describe that client as the legacy login, not current Tidepool OAuth.
+
+## Ownership: open source
+
+Public, with outside users. Commit on a branch and push it to GitHub. Merging to `main`, tags and releases happen on Tristan's request.
